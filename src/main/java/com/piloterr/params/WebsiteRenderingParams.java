@@ -63,6 +63,12 @@ public final class WebsiteRenderingParams implements PiloterrParams {
       return this;
     }
 
+    /** When true, return {"result": html} instead of the raw HTML string. A proxy error page is still an error and is not returned. Default: false. */
+    public Builder returnPageSource(Boolean value) {
+      values.put("return_page_source", value);
+      return this;
+    }
+
     /** Comma-separated list of fields to keep in the response, with dot notation for nested fields (e.g. name,location.city). Does not change the credit cost. */
     public Builder fields(String value) {
       values.put("fields", value);

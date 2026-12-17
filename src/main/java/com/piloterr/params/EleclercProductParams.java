@@ -39,7 +39,7 @@ public final class EleclercProductParams implements PiloterrParams {
       return this;
     }
 
-    /** E.Leclerc store sign code. This selects that store's price and stock. */
+    /** E.Leclerc store sign code. This selects that store's drive and click-and-collect price and stock, not the shelf price. */
     public Builder storeId(String value) {
       values.put("store_id", value);
       return this;

@@ -33,7 +33,7 @@ public final class OvokoAdParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Full Ovoko listing URL. The last path segment must be a SKU slug (example: qbb17557-95c827460c-porsche-macan-...) or a known product prefix. */
+    /** Required. Full Ovoko or RRR.lt listing URL, such as a Search results[].url. Ad does not search: an OEM number, a title or a SKU alone returns 400. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

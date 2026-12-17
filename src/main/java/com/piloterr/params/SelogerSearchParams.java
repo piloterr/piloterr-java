@@ -33,7 +33,7 @@ public final class SelogerSearchParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. A valid SeLoger search results URL. Any SeLoger search page URL with filters is supported: location, property type, price range, surface, and number of rooms can all be embedded in the URL. */
+    /** Required. A SeLoger search results URL. Run a search on seloger.com and copy the URL of the results page: location, property type, price, surface and rooms filters are all applied. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

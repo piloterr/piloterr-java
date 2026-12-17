@@ -33,57 +33,51 @@ public final class OlxSearchParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Search keyword or phrase, as you would type it in the OLX search bar. Supports Portuguese terms for Brazilian inventory. */
+    /** Required. Keyword or OLX search URL. */
     public Builder query(String value) {
       values.put("query", value);
       return this;
     }
 
-    /** OLX category slug to restrict results to a specific vertical. Common values: */
-    public Builder category(String value) {
-      values.put("category", value);
+    /** Country code. Default pl. Ignored when query is a full URL. */
+    public Builder region(String value) {
+      values.put("region", value);
       return this;
     }
 
-    /** Brazilian state abbreviation to filter results geographically. */
-    public Builder state(String value) {
-      values.put("state", value);
+    /** Page number from 1. Page 2 does not repeat page 1 listing ids. */
+    public Builder page(Number value) {
+      values.put("page", value);
       return this;
     }
 
-    /** City slug to narrow results to a specific municipality. Use lowercase with hyphens. */
-    public Builder city(String value) {
-      values.put("city", value);
+    /** OLX Brazil only. Keep listings with one OLX Guarantee benefit. One value at a time. */
+    public Builder benefit(String value) {
+      values.put("benefit", value);
       return this;
     }
 
-    /** Minimum listing price in BRL. */
-    public Builder minPrice(Number value) {
-      values.put("min_price", value);
-      return this;
-    }
-
-    /** Maximum listing price in BRL. */
-    public Builder maxPrice(Number value) {
-      values.put("max_price", value);
-      return this;
-    }
-
-    /** Filter by seller type. */
-    public Builder sellerType(String value) {
-      values.put("seller_type", value);
-      return this;
-    }
-
-    /** Sort order for results. Default: "relevance". */
+    /** Order of the results. newest puts the latest listings first. Empty keeps the OLX relevance order. */
     public Builder sort(String value) {
       values.put("sort", value);
       return this;
     }
 
-    /** Page number for paginated results. Default: 1. Default: 1. */
-    public Builder page(Number value) {
-      values.put("page", value);
+    /** Lowest price in the local currency. OLX Brazil filters whole reais, so decimals round down. */
+    public Builder minPrice(Number value) {
+      values.put("min_price", value);
+      return this;
+    }
+
+    /** Highest price in the local currency. OLX Brazil filters whole reais, so decimals round up. Must not be below min_price. */
+    public Builder maxPrice(Number value) {
+      values.put("max_price", value);
+      return this;
+    }
+
+    /** When true, return raw HTML. */
+    public Builder returnPageSource(Boolean value) {
+      values.put("return_page_source", value);
       return this;
     }
 

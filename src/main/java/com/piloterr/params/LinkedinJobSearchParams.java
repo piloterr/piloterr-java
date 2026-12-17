@@ -81,7 +81,7 @@ public final class LinkedinJobSearchParams implements PiloterrParams {
       return this;
     }
 
-    /** Page number for paginating through results. Default is 1. Each page returns up to 25 job listings. Default: 1. */
+    /** Page number. Default is 1. Default: 1. */
     public Builder page(Number value) {
       values.put("page", value);
       return this;

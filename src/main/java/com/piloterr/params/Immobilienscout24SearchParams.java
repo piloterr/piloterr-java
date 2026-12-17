@@ -33,7 +33,7 @@ public final class Immobilienscout24SearchParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Where to search. Default: "berlin/berlin". */
+    /** Required. Where to search. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

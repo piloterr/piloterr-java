@@ -33,7 +33,7 @@ public final class GlassdoorCompanyInfoParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Company URL or employer id.\n\nExample:\n\n 1692882 */
+    /** Required. Company URL or employer id. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

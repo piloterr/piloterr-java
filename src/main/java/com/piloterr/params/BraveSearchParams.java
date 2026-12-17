@@ -45,18 +45,6 @@ public final class BraveSearchParams implements PiloterrParams {
       return this;
     }
 
-    /** Country code, for example us, fr, gb, de. Default: "us". */
-    public Builder gl(String value) {
-      values.put("gl", value);
-      return this;
-    }
-
-    /** Language code, for example en, fr, de. Default: "en". */
-    public Builder hl(String value) {
-      values.put("hl", value);
-      return this;
-    }
-
     /** Comma-separated list of fields to keep in the response, with dot notation for nested fields (e.g. name,location.city). Does not change the credit cost. */
     public Builder fields(String value) {
       values.put("fields", value);

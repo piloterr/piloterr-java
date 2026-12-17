@@ -33,7 +33,7 @@ public final class GlassdoorCompanySearchParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Employer keyword, or a full Glassdoor autocomplete URL.\n\nExample:\n\n airbus */
+    /** Required. Employer keyword, or a full Glassdoor autocomplete URL. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

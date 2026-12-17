@@ -33,9 +33,15 @@ public final class WalmartProductParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Full Walmart product page URL. */
+    /** Required. Walmart product URL or numeric item id. */
     public Builder query(String value) {
       values.put("query", value);
+      return this;
+    }
+
+    /** When true, return {"result": html} instead of the parsed product. */
+    public Builder returnPageSource(Boolean value) {
+      values.put("return_page_source", value);
       return this;
     }
 

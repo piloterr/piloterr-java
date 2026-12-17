@@ -33,7 +33,7 @@ public final class SelogerAgencyParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. A valid SeLoger agency profile URL. */
+    /** Required. A SeLoger agency profile URL (for example provider.profile_url from a search result), a SeLoger agency ID or a legacy numeric agency ID. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

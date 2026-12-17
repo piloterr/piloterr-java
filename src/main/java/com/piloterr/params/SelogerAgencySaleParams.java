@@ -33,13 +33,13 @@ public final class SelogerAgencySaleParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. A valid SeLoger agency ID. */
+    /** Required. The SeLoger agency to list, as one of: */
     public Builder query(String value) {
       values.put("query", value);
       return this;
     }
 
-    /** Page number for paginating through the agency's sale listings. Default: 1. */
+    /** Page number, 20 listings per page. A page past the last one returns an empty results array. Default: 1. */
     public Builder page(Number value) {
       values.put("page", value);
       return this;

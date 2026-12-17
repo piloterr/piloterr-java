@@ -33,7 +33,7 @@ public final class OvokoSearchParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Full Ovoko search URL. Only search pages are accepted (not category, catalog, or offer pages). */
+    /** Required. Full Ovoko or RRR.lt search URL. Put the OEM number or keywords in q. A bare OEM number returns 400. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

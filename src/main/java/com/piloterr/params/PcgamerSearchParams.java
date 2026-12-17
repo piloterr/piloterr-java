@@ -6,14 +6,14 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * Parameters for {@code GET / POST /v2/olx/product}.
+ * Parameters for {@code GET / POST /v2/pcgamer/search}.
  *
  * <p>Generated from the Piloterr OpenAPI document. Do not edit by hand.
  */
-public final class OlxProductParams implements PiloterrParams {
+public final class PcgamerSearchParams implements PiloterrParams {
   private final Map<String, Object> values;
 
-  private OlxProductParams(Map<String, Object> values) {
+  private PcgamerSearchParams(Map<String, Object> values) {
     this.values = values;
   }
 
@@ -27,15 +27,21 @@ public final class OlxProductParams implements PiloterrParams {
     return values;
   }
 
-  /** Builder for {@link OlxProductParams}. */
+  /** Builder for {@link PcgamerSearchParams}. */
   public static final class Builder {
     private final Map<String, Object> values = new LinkedHashMap<>();
 
     private Builder() {}
 
-    /** Required. Full URL of the OLX listing page to retrieve. Must be a valid olx.com.br listing URL. Example 1: */
+    /** Keyword, a PC Gamer URL, or empty for the front page. */
     public Builder query(String value) {
       values.put("query", value);
+      return this;
+    }
+
+    /** Page number. Starts at 1. Default: 1. */
+    public Builder page(Number value) {
+      values.put("page", value);
       return this;
     }
 
@@ -57,12 +63,9 @@ public final class OlxProductParams implements PiloterrParams {
       return this;
     }
 
-    /** Validates required parameters and returns the immutable {@link OlxProductParams}. */
-    public OlxProductParams build() {
-      if (values.get("query") == null) {
-        throw new PiloterrSerializationException("The \"query\" parameter is required.", "query");
-      }
-      return new OlxProductParams(java.util.Collections.unmodifiableMap(new LinkedHashMap<>(values)));
+    /** Validates required parameters and returns the immutable {@link PcgamerSearchParams}. */
+    public PcgamerSearchParams build() {
+      return new PcgamerSearchParams(java.util.Collections.unmodifiableMap(new LinkedHashMap<>(values)));
     }
   }
 }

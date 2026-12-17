@@ -33,7 +33,7 @@ public final class GlassdoorJobInfoParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Job listing URL or jl id.\n\nExample:\n\n 1010283388161 */
+    /** Required. Job listing URL or jl id. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

@@ -6,7 +6,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * Parameters for {@code GET / POST /v2/finder/linkedin-industries}.
+ * Parameters for {@code GET /v2/finder/linkedin-industries}.
  *
  * <p>Generated from the Piloterr OpenAPI document. Do not edit by hand.
  */

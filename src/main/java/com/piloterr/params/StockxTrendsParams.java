@@ -39,7 +39,7 @@ public final class StockxTrendsParams implements PiloterrParams {
       return this;
     }
 
-    /** Sort order for trending results. Default: "featured". */
+    /** Sort order for trending results. Default: "release_date". */
     public Builder sortBy(String value) {
       values.put("sort_by", value);
       return this;

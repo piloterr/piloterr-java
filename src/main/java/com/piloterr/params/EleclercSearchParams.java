@@ -39,7 +39,7 @@ public final class EleclercSearchParams implements PiloterrParams {
       return this;
     }
 
-    /** ID of a specific E.Leclerc store to search in. */
+    /** E.Leclerc store sign code. It biases search toward that store. */
     public Builder storeId(String value) {
       values.put("store_id", value);
       return this;

@@ -33,9 +33,21 @@ public final class WalmartSearchParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Full Walmart search results URL. */
+    /** Required. Keyword or a Walmart search URL. */
     public Builder query(String value) {
       values.put("query", value);
+      return this;
+    }
+
+    /** Page number, starting at 1. */
+    public Builder page(Number value) {
+      values.put("page", value);
+      return this;
+    }
+
+    /** When true, return {"result": html} instead of the parsed cards. */
+    public Builder returnPageSource(Boolean value) {
+      values.put("return_page_source", value);
       return this;
     }
 

@@ -33,7 +33,7 @@ public final class SelogerPropertyParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. A valid SeLoger property listing URL. */
+    /** Required. A SeLoger property listing URL, for example the url field of a search result whose portal is seloger. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

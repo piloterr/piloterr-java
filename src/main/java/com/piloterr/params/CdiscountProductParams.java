@@ -33,9 +33,21 @@ public final class CdiscountProductParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. Full Cdiscount product page URL. */
+    /** Required. Cdiscount product page URL, a dp.aspx?sku= URL, or the sku itself. */
     public Builder query(String value) {
       values.put("query", value);
+      return this;
+    }
+
+    /** Short product name used in the Cdiscount sku, such as geb. Sent with ean. */
+    public Builder name(String value) {
+      values.put("name", value);
+      return this;
+    }
+
+    /** EAN barcode. With name, the scraper calls https://www.cdiscount.com/dp.aspx?sku={name}{ean}. */
+    public Builder ean(String value) {
+      values.put("ean", value);
       return this;
     }
 

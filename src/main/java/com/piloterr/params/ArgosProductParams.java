@@ -39,7 +39,7 @@ public final class ArgosProductParams implements PiloterrParams {
       return this;
     }
 
-    /** When true, return raw HTML. */
+    /** When true, return raw HTML as {"result": "..."}. */
     public Builder returnPageSource(Boolean value) {
       values.put("return_page_source", value);
       return this;

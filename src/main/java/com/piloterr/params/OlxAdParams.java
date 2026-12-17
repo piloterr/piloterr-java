@@ -39,7 +39,7 @@ public final class OlxAdParams implements PiloterrParams {
       return this;
     }
 
-    /** Ignored when query is a full URL. The host selects the country. */
+    /** Ignored when query is a full URL. The host selects the country, for example br for olx.com.br. */
     public Builder region(String value) {
       values.put("region", value);
       return this;

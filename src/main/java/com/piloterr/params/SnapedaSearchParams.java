@@ -45,7 +45,7 @@ public final class SnapedaSearchParams implements PiloterrParams {
       return this;
     }
 
-    /** When true, return the raw rendered HTML as {"result": "..."} instead of structured JSON. Defaults to false. */
+    /** When true, return the raw search response as {"result": "..."} instead of structured JSON. Defaults to false. */
     public Builder returnPageSource(Boolean value) {
       values.put("return_page_source", value);
       return this;

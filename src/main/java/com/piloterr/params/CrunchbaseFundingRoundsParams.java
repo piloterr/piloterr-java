@@ -33,7 +33,7 @@ public final class CrunchbaseFundingRoundsParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Filter funding rounds announced within the last N days. Default: 1. */
+    /** Filter funding rounds announced within the last N days. Default: 0. */
     public Builder daysSinceAnnouncement(Number value) {
       values.put("days_since_announcement", value);
       return this;

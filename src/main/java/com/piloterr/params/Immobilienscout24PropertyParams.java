@@ -33,7 +33,7 @@ public final class Immobilienscout24PropertyParams implements PiloterrParams {
 
     private Builder() {}
 
-    /** Required. The expose id, or the expose page URL. Default: "168052908". */
+    /** Required. The expose id, or the expose page URL. */
     public Builder query(String value) {
       values.put("query", value);
       return this;

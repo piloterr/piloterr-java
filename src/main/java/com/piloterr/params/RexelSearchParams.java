@@ -45,7 +45,7 @@ public final class RexelSearchParams implements PiloterrParams {
       return this;
     }
 
-    /** When true, return rendered HTML instead of JSON. */
+    /** When true, return the page HTML instead of JSON. */
     public Builder returnPageSource(Boolean value) {
       values.put("return_page_source", value);
       return this;

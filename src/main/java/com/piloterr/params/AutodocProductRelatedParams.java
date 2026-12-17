@@ -45,7 +45,7 @@ public final class AutodocProductRelatedParams implements PiloterrParams {
       return this;
     }
 
-    /** Required. Required. pkw (passenger cars) or lkw (commercial). Must match the compatibility row. Default: "pkw". */
+    /** Required. Required. pkw (passenger cars) or lkw (commercial). Must match the compatibility row. */
     public Builder vehicleType(String value) {
       values.put("vehicle_type", value);
       return this;
